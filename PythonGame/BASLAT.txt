@@ -1,0 +1,4 @@
+Oyunu Windows'ta BASLAT.bat dosyasina çift tıklayarak açın.
+İlk açılışta gerekli pygame kütüphanesini otomatik kurar.
+Kurulum için internet bağlantısı gerekir.
+Hata oluşursa siyah komut penceresindeki mesajı kapatmadan paylaşın.
